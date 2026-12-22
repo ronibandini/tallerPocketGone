@@ -125,7 +125,7 @@ La **Peach Cantenna** es una antena externa experimental que puede utilizarse co
 
 🎥 Tutorial:
 
-👉 [Peach Cantenna — video](https://www.youtube.com/shorts/9D4QXmoz1AM)
+👉 https://buy.stripe.com/bJe28q9cZbKyems0vS8og0g
 
 También existen otras experiencias con antenas externas documentadas en el proyecto.
 
@@ -216,7 +216,7 @@ Issue relacionada:
 
 Revisá:
 
-* tipo de conector
+* el conector debe ser SMA macho
 * continuidad
 * cable
 * adaptación
@@ -232,6 +232,12 @@ Issue relacionada:
 ## ¿Por qué funciona durante unos segundos y después parece detenerse?
 
 El ciclo de operación es 50 segundos versus 10 segundos de ventana.
+
+---
+
+## ¿Cómo puedo mejorar el alcance?
+
+Intentar un ángulo con vista de línea directa al parlante, aunque la distancia sea mayor. Reemplazar el módulo de radiofrecuencia por E01-2G4M27D y sumar el Peach Cantenna.
 
 ---
 
